@@ -1,0 +1,25 @@
+{% import '_includes/forms.twig' as forms %}
+
+{{ forms.textField({
+    label: 'Starting latitude',
+    instructions: 'Where the map is centred when an entry has no pin yet (-90 to 90).',
+    id: 'defaultLat', name: 'defaultLat', type: 'number', value: field.defaultLat,
+    errors: field.getErrors('defaultLat'),
+}) }}
+{{ forms.textField({
+    label: 'Starting longitude',
+    instructions: '-180 to 180.',
+    id: 'defaultLng', name: 'defaultLng', type: 'number', value: field.defaultLng,
+    errors: field.getErrors('defaultLng'),
+}) }}
+{{ forms.textField({
+    label: 'Starting zoom',
+    instructions: '0 is the whole world, 18 is a street. A new entry starts here.',
+    id: 'defaultZoom', name: 'defaultZoom', type: 'number', value: field.defaultZoom,
+    errors: field.getErrors('defaultZoom'),
+}) }}
+{{ forms.lightswitchField({
+    label: 'Show a box for a typed address',
+    instructions: 'Free text kept next to the pin. It is not looked up on any server and does not move the pin.',
+    id: 'showAddress', name: 'showAddress', on: field.showAddress,
+}) }}

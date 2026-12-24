@@ -1,0 +1,24 @@
+{
+  "name": "urgesta/craft-map-field",
+  "description": "A map location field for Craft 5: click or drag a pin, or type latitude and longitude. Stores the position, zoom and an optional address.",
+  "type": "craft-plugin",
+  "keywords": ["craft", "craftcms", "plugin", "fields", "map", "location", "latitude", "longitude"],
+  "license": "proprietary",
+  "authors": [{ "name": "Urgesta AS" }],
+  "require": { "php": ">=8.2", "craftcms/cms": "^5.0.0" },
+  "require-dev": { "phpunit/phpunit": "^10.5 || ^11.0" },
+  "autoload": { "psr-4": { "urgesta\\mapfield\\": "src/" } },
+  "autoload-dev": { "psr-4": { "urgesta\\mapfield\\tests\\": "tests/" } },
+  "extra": {
+    "handle": "urgesta-map-field",
+    "name": "Map Field",
+    "developer": "Urgesta AS",
+    "documentationUrl": "https://github.com/norwaychris1/craft-map-field/blob/main/README.md",
+    "class": "urgesta\\mapfield\\Plugin",
+    "changelogUrl": "https://raw.githubusercontent.com/norwaychris1/craft-map-field/main/CHANGELOG.md"
+  },
+  "support": {
+    "issues": "https://github.com/norwaychris1/craft-map-field/issues",
+    "docs": "https://github.com/norwaychris1/craft-map-field/blob/main/README.md"
+  }
+}

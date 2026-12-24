@@ -1,0 +1,32 @@
+{% import '_includes/forms.twig' as forms %}
+
+{{ forms.textField({
+    label: 'Tile address',
+    instructions: 'Where the map pictures come from. Must start with https:// and contain {z}, {x} and {y}. The default is the standard OpenStreetMap server, which is fine for a small site. A busy site should use its own tile provider and follow that provider\'s rules.',
+    id: 'tileUrl',
+    name: 'tileUrl',
+    value: settings.tileUrl,
+    errors: settings.getErrors('tileUrl'),
+    required: true,
+}) }}
+
+{{ forms.textField({
+    label: 'Credit line',
+    instructions: 'Shown in the corner of every map. The default credits OpenStreetMap, as its tile rules ask. Change it to match the provider you use.',
+    id: 'attribution',
+    name: 'attribution',
+    value: settings.attribution,
+    errors: settings.getErrors('attribution'),
+    required: true,
+}) }}
+
+{{ forms.textField({
+    label: 'Highest zoom',
+    instructions: 'The closest zoom level the map allows (1 to 22). Most providers stop at 18 or 19.',
+    id: 'maxZoom',
+    name: 'maxZoom',
+    type: 'number',
+    size: 4,
+    value: settings.maxZoom,
+    errors: settings.getErrors('maxZoom'),
+}) }}

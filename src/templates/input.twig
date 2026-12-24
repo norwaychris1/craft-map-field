@@ -1,0 +1,20 @@
+<div class="urgesta-mapinput" id="{{ id }}"
+     data-lat="{{ value ? value.lat : '' }}" data-lng="{{ value ? value.lng : '' }}" data-zoom="{{ value ? value.zoom : field.defaultZoom }}"
+     data-start-lat="{{ field.defaultLat }}" data-start-lng="{{ field.defaultLng }}"
+     data-tiles="{{ tileUrl }}" data-attribution="{{ attribution }}" data-max-zoom="{{ maxZoom }}">
+  <div class="urgesta-mapinput__map" tabindex="0" role="application"
+       aria-label="Map. Press an arrow key to move the pin, Shift with an arrow for bigger steps, plus or minus to zoom, Enter to place the pin in the middle, Delete to clear it."
+       style="height:320px"></div>
+  <p class="urgesta-mapinput__hint light">Click the map or drag the pin. Or type the numbers.</p>
+  <div class="urgesta-mapinput__row">
+    <label>Latitude <input type="text" inputmode="decimal" class="text" data-part="lat" name="{{ name }}[lat]" value="{{ value ? value.lat : '' }}" autocomplete="off"></label>
+    <label>Longitude <input type="text" inputmode="decimal" class="text" data-part="lng" name="{{ name }}[lng]" value="{{ value ? value.lng : '' }}" autocomplete="off"></label>
+    <label>Zoom <input type="text" inputmode="numeric" class="text" data-part="zoom" name="{{ name }}[zoom]" value="{{ value ? value.zoom : field.defaultZoom }}" size="3" autocomplete="off"></label>
+    <button type="button" class="btn small" data-part="clear">Clear pin</button>
+  </div>
+  {% if field.showAddress %}
+    <label class="urgesta-mapinput__address">Address (typed, optional)
+      <input type="text" class="text fullwidth" data-part="address" name="{{ name }}[address]" value="{{ value ? value.address : '' }}" maxlength="255" autocomplete="off">
+    </label>
+  {% endif %}
+</div>
