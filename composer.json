@@ -2,7 +2,7 @@
   "name": "urgesta/craft-map-field",
   "description": "A map location field for Craft 5: click or drag a pin, or type latitude and longitude. Stores the position, zoom and an optional address.",
   "type": "craft-plugin",
-  "keywords": ["craft", "craftcms", "plugin", "fields", "map", "location", "latitude", "longitude"],
+  "keywords": ["craft", "craftcms", "plugin", "fields", "map", "location", "latitude", "longitude", "map field", "location field", "pin", "openstreetmap", "coordinates"],
   "license": "proprietary",
   "authors": [{ "name": "Urgesta AS" }],
   "require": { "php": ">=8.2", "craftcms/cms": "^5.0.0" },

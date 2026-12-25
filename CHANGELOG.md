@@ -1,5 +1,10 @@
 # Release Notes for Map Field, for Craft
 
+## 1.0.1 - 2026-12-25
+
+### Changed
+- Store keywords: map field, location field, pin, openstreetmap and coordinates added. No change to how the plugin works.
+
 ## 1.0.0 - 2026-12-25
 
 ### Added
